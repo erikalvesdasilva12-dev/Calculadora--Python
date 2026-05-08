@@ -16,9 +16,9 @@ elif operacao == '2':
     resultado = numero1 - numero2
     print(f'Resultado da subtração: {resultado}')
 elif operacao == '3':
-    resultado = numero1 + numero2
+    resultado = numero1 * numero2
     print(f'Resultado da multiplicação: {resultado}')
 elif opercao == '4':
-    resultado = numero1 + numero2
+    resultado = numero1 / numero2
     print(f'Resultado da divisão: {resultado}')
     
